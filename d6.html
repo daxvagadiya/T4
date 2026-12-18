@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // Dictionary
+        const person={firstname:"ABC",lastname:"XYZ",age:20};
+        document.write(person.firstname+"<br>");
+        document.write(person["lastname"]+"<br>");
+
+        // How to access Array 
+        const fruit=["Banana","Orange","Apple","Mango"]
+        document.write(fruit[0]+"<br>")
+        document.write(fruit[1]+"<br>")
+        document.write(fruit[2]+"<br>")
+        document.write(fruit[3]+"<br>")
+        document.write(fruit.length+"<br>")
+        document.write(fruit[fruit.length-2]+"<br>")
+
+        // Array of the object
+        let student=[
+            {name:"Rahul",age:19},
+            {name:"Amit",age:20},
+            {name:"Bokuchod",age:32},
+            {name:"Pekka",age:65}
+        ];
+        document.write(student[0].name+"<br>")
+        document.write(student[3].age+"<br>")
+
+
+        
+       
+    </script>
+
+    <!-- // Condition and Loop -->
+
+
+    <!-- if condition -->
+    <script>
+        let IndivisionBsRollNumber157=true;
+        if(IndivisionBsRollNumber157){console.log("Welcome user"+"<br>")}
+    </script>
+
+
+    <!-- if-else condition -->
+    <script>
+        let age=16;
+        if(age>18){document.write("Allowed for voteing"+"<br>")}
+        else{document.write("Notallowed for Voteing"+"<br>")}
+    </script>
+
+
+    <!-- if-else if condition -->
+    <script>
+        let score=86;
+        if(score>=90){document.write("Grade A"+"<br>")}
+        else if(score>=80){document.write("Grade B"+"<br>")}
+        else if(score>=70){document.write("Grade C"+"<br>")}
+        else document.write("Fail"+"<br>")
+    </script>
+
+
+    <!-- Switch -->
+    <script>
+        let role="Admin"
+        switch(role){
+            case "Admin":document.write("Full Access"+"<br>")
+            break
+            case "Editor":document.write("Edit Aceess"+"<br>")
+            break
+            case "View":document.write("Read only"+"<br>")
+            break
+            default:document.write("No Access"+"<br>")
+        }
+    </script>
+
+    <!-- Ternery Operator -->
+     <script>
+        let age1=15;
+        let result=age1>18?"Adult":"Minor";
+        document.write(result+"<br>")
+     </script>
+
+     <!-- Loop -->
+      <script>
+        // for loop
+        for(let i=1;i<=10;i++){console.log("5*"+i+"="+(i*5))}
+      </script>
+
+      <!-- While loop -->
+       <script>
+        let i1=1
+        while(i1<=5){console.log(i1);i1++}
+        
+       </script>
+
+       <!-- do-While loop -->
+        <script>
+            let j=6
+            do{console.log(j);j++}
+            while(j<=5);
+
+        </script>
+
+        <!-- for....of loop -->
+         <script>
+            let fruits=["Banana","Orange","Apple","Mango"]
+            for(let fruit of fruits){console.log(fruit)}
+         </script>
+
+         <!-- for...in loop -->
+          <script>
+            let user={name:"abc",age:25,cith:"Ahmedabad"}
+            for(let key in user)(console.log(key+":"+user[key]))
+          </script>
+</head>
+
+<body>
+    
+</body>
+</html>
