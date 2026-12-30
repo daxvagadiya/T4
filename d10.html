@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Rest parameter -->
+     <script>
+        function fun(a,b,...c){
+        console.log(a)
+        console.log(b)
+        console.log(c)
+        console.log(c[1])
+        console.log(c.length)
+        console.log(c.indexOf(4))
+        console.log(c.indexOf(2))
+     }
+     fun(1,2,3,4,5)
+     </script>
+
+     <!-- Spread Operator -->
+      <!-- Quickly copy one array to another array -->
+       <script>
+        arr1=[10,42,35];
+        arr2=[14,56];
+        let array_test=[arr1,arr2];
+        console.log(array_test);
+        document.write(array_test)
+        arr=[...arr1,...arr2]
+        console.log(arr)
+        console.log(...arr)
+
+       </script>
+
+       <!-- Default parameter -->
+        <script>
+            function multiply(a,b=2){return a*b}
+            let num1=multiply(5)
+            console.log(num1)
+            let num2=multiply(5,8)
+            console.log(num2)
+        </script>
+
+        <!-- Pop Up Boxes -->
+         <!-- Alert,Conform,Prompt -->
+          <!-- 1. Alert -->
+           <script>
+            function abc(){
+                alert("This is warning msg")
+                document.write("Warning!!!")
+
+            }
+           </script>
+           <input type="button" value="ok" onclick="abc()">
+
+           <!-- 2. Conform -->
+            <script>
+                function abc(){
+                    res=confirm("Do you want to continue?")
+                        if(res==true){document.write("User Want")
+                            return true
+                        }
+                        else{document.write("User Does not want")
+                            return false
+                        }
+                }
+            </script>
+            <input type="button" value="ok2" onclick="abc()">
+            
+            <!-- 3. prompt -->
+             <script>
+                function abc1(){
+                    var res=prompt("Enter your Name: ","Your Name Here")
+                    document.write("You Entered: "+res)
+                }
+             </script>
+             <input type="button" value="ok3" onclick="abc1()">
+            
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- --------------------------------------------------------------------------------------------------------- -->
+                <!-- Event Object (onkeydown=onkeypess,onkeyup) -->
+<!-- --------------------------------------------------------------------------------------------------------- -->
+    <!-- 1.Event.target -->
+     <select name="" id="" onchange="show(event)">
+        <option value="readonly">select color</option>
+        <option value="Red">Red</option>
+        <option value="Blue">Blue</option>
+     </select>
+     <script>
+        function show(e){
+                        document.body.style.backgroundColor =e.target.value;
+
+        }
+     </script>
+</body>
+</html>

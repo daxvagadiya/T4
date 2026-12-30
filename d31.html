@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- way to access form element -->
+     <script>
+        function fun1(){
+            // // method 1- obj=document.form_name.element_name.value
+            // var obj=document.f1.t1.value
+            // alert(obj)
+
+            // method 2- obj=documet.forms["formname"]["Elementname"].value
+            //use for multiple forms
+            // var obj=document.forms["f1"]["t1"].value
+            // alert(obj)
+
+            //method 3- obj=document.getElementById("i1").value
+            //morden method
+            var obj=document.getElementById("i1").value
+            
+            if(obj.length==0){
+                alert("Please, Enter some value.")
+            }
+            else{
+                alert("Input Submitted.✔")
+            }
+
+        }
+     </script>
+     <form name="f1" onsubmit="return fun1()">
+        <input type="text" name="t1" id="i1">
+        <input type="submit">
+     </form>
+     
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script language="javascript" type="text/javascript"></script>
+</head>
+<body>
+    <!-- Finction 
+    -> Group of reuseble code -> claa anytime in program
+    -> Improve -> Reusability & reduce -> Repetation -->
+
+    <!-- 1. function triggerd by event(Button click) -->
+    <script>
+    //    function showMessage(a,b){alert(a+ "   "+b)}
+    </script>
+    <input type="button" value="clickme" onclick="showMessage(5,10)">
+
+    <!-- 2. function called Explicitly from JS code -->
+     <script>
+     //   function add(a,b){return a+b;}
+        let result=add(5,10);
+        document.write("<br>"+"🥰😘😍🤩🤩😴😜🤑😡🥵😱😨👺👹😈🧐🤓🐯🦁🐱")
+        document.write(result)
+     </script>
+
+     <!-- 3. Autometically Executed function -->
+      <script>
+        (function(){document.write("Welcome to our Website");})()
+      </script>
+    
+    <!-- 4. one function calling another function -->
+     <script>
+        function info(first,last){
+            var full=first+" "+last
+            return full
+        }
+        function hello(){var result=info('abc','xyz')
+            document.write(result)
+        }
+     </script>
+     <input type="button" onclick="hello()" value="info">
+
+
+     
+</body>
+</html>

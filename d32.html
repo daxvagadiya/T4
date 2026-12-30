@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Regular Expression(Regex) -->
+    <script>
+        function fun1(){
+            pat=/^\d{10}/i;
+            // i ave to case insencitive thay
+            // [] ma compusory line ma avvu joiye
+            // [^abc] ave to ana sivay nu badhu
+            // [0-9] ma digit avuu joiye string ma
+            // [^0-9] ma only digits not allowed
+            //^A only for start with A
+            // f$ end with this latter OR ^/d{10}$/
+            // ; for OR function
+
+
+
+            u=document.getElementById("t1").value
+            if(pat.test(u)){
+                alert("Pattern Matched")
+            }
+            else{
+                alert("Pattern Not Matched")
+            }
+        }
+    </script>
+    <input type="text" id="t1">
+    <input type="submit" onclick="fun1()">
+</body>
+</html>

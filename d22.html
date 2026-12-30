@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body >
+    <p>Hello</p>
+    <p class="c1">Everyone</p>
+    <p class="c1">How Are You!!</p>
+
+    <script>
+        // document.querySelector('p').style.color="red"
+        // document.querySelector(".p1").style.color="brown"
+
+        // var x=document.querySelectorAll("p");
+        // // x[1].style.color="red";
+        // for(var i=0;i<x.length;i++){
+        //     x[i].style.color="red"
+        // }
+
+        var x=document.getElementsByClassName("c1");
+        for(var i=0;i<x.length;i++){
+            x[i].style.color="brown"
+        }
+    </script>
+<!-- --------------------------------------------------------------------------------------------------------- -->
+    <!-- Event Handling -->
+<!-- --------------------------------------------------------------------------------------------------------- -->
+    <!-- 1. function call without parameter -->
+    <script>
+        function down(){
+            document.getElementById("test").innerHTML="Mouse Down"
+        }
+    </script>
+    <p onmousedown="down()" id="test">Test</p>
+
+    <!-- 2. function call -->
+     <script>
+        function down1(x){
+            x.innerHTML="Mouse down"
+            x.style.color="green"
+        }
+
+     </script>
+     <p onmousedown="down1(this)" >Test2</p>
+
+     <!-- 3.Inline JS(No function call) -->
+      
+      <p onmouseover="this.style.color='red';this.innerHTML='Mouse Over'">Test3</p>
+
+<!-- --------------------------------------------------------------------------------------------------------- -->
+                <!-- Mouse Event (onclick,onMouceDown,onMouceUp,OnMouseOver,OnMouceOut) -->
+<!-- --------------------------------------------------------------------------------------------------------- -->
+    <!-- 1. ON CLICK() -->
+    <button onclick="alert('clicked');this.style.color='red'">On Click Event</button>
+
+    <!-- 2. OnMouceDown & OnMouceUp -->
+    <div onmousedown="mdown(this)" onmouseup="mup(this)" style="background-color: lightblue;width: 100px; padding: 20px;">Click Me</div>
+    <Script>
+        function mdown(e){
+            e.style.backgroundColor="yellow"
+            e.innerHTML="Mouse Down"
+        }
+        function mup(e){
+            e.style.backgroundColor="pink"
+            e.innerHTML="Mouse up"
+        }
+    </Script>
+
+    <!-- 2. OnMouceOver & OnMouceOut -->
+    <div onmouseover="mover(this)" onmouseout="mout(this)" style="background-color: lightblue;width: 100px; padding: 20px;">Click Me</div>
+    <Script>
+        function mover(e){
+            e.style.backgroundColor="yellow"
+            e.innerHTML="Mouse Down"
+        }
+        function mout(e){
+            e.style.backgroundColor="hotpink"
+            e.innerHTML="Mouse up"
+        }
+    </Script>
+
+    <script>
+        function fun1(){
+            id.bgColor="blue"
+        }
+        function fun2(){
+            id.bgColor="red"
+        }
+        </script>
+        
+    
+
+
+</body >
+</html>

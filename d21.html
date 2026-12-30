@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Unit - 9 DOM & Event -->
+     <!-- DOM->Document object model -->
+
+
+     <!-- 1. documnet object -->
+
+
+
+      <!-- 2. getElementById --> 
+      <p id="p1" title="Demo">Hello</p>
+      <script>
+        document.getElementById("p1").innerHTML="<b>hii</b>"
+       
+        document.getElementById("p1").style.backgroundColor="yellow"
+       
+      </script>
+      <p id="p2">Hello</p>
+      <script>
+       
+        document.getElementById("p2").innerText="<b>hii</b>"
+        document.getElementById("p2").style.backgroundColor="yellow"
+      </script>
+
+      <img src="" alt="" id="p3">
+      <script>
+        
+        document.getElementById("p3").setAttribute("src","image2.jpg")
+      </script>
+
+
+
+    <!-- <p id="p4" title="Demo">Hello</p>
+    <script>
+         alert(document.getElementById("p4").getAttribute("title"))
+         alert(document.getElementById("p4").removeAttribute("title"))
+
+    </script> -->
+
+    <p class="c1">Hello</p>
+    <p class="c1">Everyone</p>
+    <script>
+        document.getElementsByClassName("c1").innerHTML="Div B5"
+    </script>
+</body>
+</html>

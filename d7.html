@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // Array method()-push(){Add}, pop(){remove}, map(){Transform}, filter(){Filter the data}, forEach(){print each}, Include(){cheak}, Find(){1st data}
+        // let fruits=["Apple","Banana"]
+        // fruits.push("Orange")
+        
+        // let remove=fruits.pop()
+        // console.log(fruits)
+        // console.log(remove)
+
+        // let nums=[1,2,3,4]
+        // let squres=nums.map(num=>num*num)
+        // console.log(squres)
+
+        // let ages=nums.filter(age=>age>=2)
+        // console.log(ages)
+        // console.log(nums.includes("2"))
+        // console.log(ages.includes(2))
+        // nums.forEach(nums=>{console.log("Number= "+nums);});
+
+        let user=[
+            {id:1,name:"Ali"},
+            {id:2,name:"OM"},
+            {id:3,name:"Dhruv"},
+            {id:4,name:"kavya"}
+
+        ]
+        let abc=user.find(u=>u.id==5)
+        console.log(abc)
+    </script>
+
+    <!-- ++ ans -- operators -->
+     <script>
+        // 1.Pre-Increment(++a){incerse value before assingn}
+        let a=5
+        let b= ++a
+        console.log(a)
+        console.log(b)
+
+        //2. Pre-Decrement(--a)
+        let c=5
+        let d= --c
+        console.log(c)
+        console.log(d)
+
+        //3. Post-Increment {Use value then increment}
+        let e=7
+        let f= e++
+        console.log(e)
+        console.log(f)
+
+        //4. Post-decrement
+        let g=7
+        let h= g--
+        console.log(g)
+        console.log(h)
+
+
+
+        let x=3
+        let y= x++ + ++x
+        console.log(x,y)
+     </script>
+</head>
+<body>
+    
+</body>
+</html>
