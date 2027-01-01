@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Local Storage & Session Storage -->
+
+    <!-- localStorage -->
+     <script>
+        //save
+        localStorage.setItem("Username","Amit")
+        localStorage.setItem("Username1","Rahul")
+
+        //retrieve
+        let user=localStorage.getItem("Username")
+        console.log(user)
+        document.write(user)
+
+        //update
+        localStorage.setItem("Username","samir")
+
+        //delete item
+        localStorage.removeItem("username")
+
+        //cleare data(remove Each and Every Data)
+        // localStorage.clear()
+        // let x=localStorage.getItem("Usarname")
+      
+
+     </script>
+
+     <!-- SessionStorage -->
+      <script>
+        //save
+        sessionStorage.setItem("name","Aryan")
+
+        //update
+        sessionStorage.setItem("name","Rahul")
+
+      </script>
+</body>
+</html>
